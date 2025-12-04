@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRID AND FLEX</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         }
+         h1{
+            display: flex;
+            justify-self: center;
+            color: black;
+            font-size: 50px;
+            font-weight: bolder;
+         }
+         h1:hover{
+            color: brown;
+         }
+         .grid-container{
+            width: 650px;
+            display: grid;
+            justify-self: center;
+            grid-template-columns: 1fr 1fr ;
+            row-gap: 10px;
+            margin-top: 50px;
+            margin-bottom: 50px;
+    
+         }
+         .grid-item{
+            background-color: brown;
+            width: 300px;
+            height: 350px;
+            border: 1px solid gray; 
+         }
+         .grid-item:hover{
+            background-color: blue;
+
+         }
+         hr{
+            border: 1px solid brown;
+         }
+         
+         </style>
+</head>
+<body>
+    <h1>TEXT SHADOW AND FLEX</h1>
+    <hr>
+    <div class="grid-container">
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+    </div>
+</body>
+</html>
